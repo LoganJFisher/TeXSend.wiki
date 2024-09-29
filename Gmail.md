@@ -19,39 +19,6 @@ Once you have a browser script manager extension installed on your browser:
 </details>
 
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
-<!---------------------------------------------------------------------------------USE GUIDE---------------------------------------------------------------------------------->
-<!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
----
-<details>
-<summary>:writing_hand: Use Guide:</summary>
-
-LaTeX code is compiled automatically upon opening an email or expanding an email in a chain. To toggle it off (or back on), click the $\TeX$ button on the action bar at the top of the email. <br>
-$~~~~$:accessibility: `Ctrl+Alt+L` shortcut to toggle compiling in an email chain.
-
-LaTeX code is not compiled automatically in drafts, but can be toggled on by clicking the $\TeX$ button in the action bar at the bottom of the draft. Editing is disabled while compile is on. <br>
-$~~~~$:accessibility: `Ctrl+Alt+K` shortcut to toggle compiling in an active draft.
-
-[KaTeX-supported environments](https://katex.org/docs/support_table) (i.e. anything on their list which is surrounded with braces (curly brackets) `{}`) (e.g. `\begin{bmatrix}` and `\begin{array}`) can be used at any place in an email. In addition to these, a set of additional delimiters have been added to allow you to create inline and display math environments with ease.
-
-$~~~~$**Additional supported math environment delimiters beyond KaTeX:**
-* Inline mode:
-  * `[; ... ;]`
-  * `\( ... \)`
-  * `\begin{math} ... \end{math}`
-* Display mode:
-  * `[(; ... ;)]`
-  * `\[ ... \]`
-  * `\begin{displaymath} ... \end{displaymath}`
-
-:bulb: Use `\displaystyle` inside inline delimiters to compile as display mode with line breaks. <br>
-$~~~~~~$ Example: `\(\displaystyle E=mc^{2}\)`
-
-Inside of a supported environment, you can use any of the many other functions provided by KaTeX (e.g. `\alpha` and `\brack`).
- 
-![Example of LaTeX for Gmail in action](https://i.imgur.com/zEIsQeL.png)
-</details>
-
-<!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
 <!---------------------------------------------------------------------------------DEVELOPMENT-------------------------------------------------------------------------------->
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
 ---

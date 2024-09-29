@@ -1,6 +1,27 @@
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+<!-----------------------------------------------------------------------------INSTALLATION GUIDE----------------------------------------------------------------------------->
+<!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+---
+<details>
+<summary>:wrench: Installation Guide:</summary>
+
+This requires the use of a browser script manager. Violentmonkey is recommended, but other options should also be compatible.
+* [Chrome](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag)
+* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)
+* [Edge](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
+* [Opera](https://github.com/OpenUserJs/OpenUserJS.org/wiki/Violentmonkey-for-Opera)
+* [Safari](https://apps.apple.com/us/app/meddlemonkey/id1539631953?mt=12)
+
+Once you have a browser script manager extension installed on your browser:
+* Click [this link](https://github.com/LoganJFisher/LaTeX-for-Gmail/raw/refs/heads/main/LaTeX-for-Gmail.user.js)
+* On the new tab, click "Install" (on the left for Violentmonkey)
+* Refresh any open Gmail tabs
+</details>
+
+<!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
 <!---------------------------------------------------------------------------------USE GUIDE---------------------------------------------------------------------------------->
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
+---
 <details>
 <summary>:writing_hand: Use Guide:</summary>
 
@@ -33,7 +54,7 @@ Inside of a supported environment, you can use any of the many other functions p
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
 <!---------------------------------------------------------------------------------DEVELOPMENT-------------------------------------------------------------------------------->
 <!---------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
- ---
+---
 <details>
 <summary>:gear: Development:</summary>
 

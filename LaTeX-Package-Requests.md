@@ -12,4 +12,4 @@ If you would like for a LaTeX package to be supported, please understand that th
 
 6. If the package you have requested is added directly into KaTeX, stop here. The package should automatically be available for use.
 
-7. If a KaTeX extension has been created to accommodate the LaTeX package that you have requested, create an [issue for "TeXMail"](https://github.com/LoganJFisher/TeXMail/issues/new?assignees=&labels=&projects=&template=feature_request.md&title=) requesting that the extension be added. 
+7. If a KaTeX extension has been created to accommodate the LaTeX package that you have requested, create an [issue for "TeXSend"](https://github.com/LoganJFisher/TeXSend/issues/new?assignees=&labels=&projects=&template=feature_request.md&title=) requesting that the extension be added. 
